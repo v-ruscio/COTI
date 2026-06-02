@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COTIZADOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>COTIZADOR MICROS Y MINIBUSES</header>
+     <h1>VALORES MAYO 2026</h1>
+
+    <input type="text" class="suma" id="miInput" placeholder="Introduzca la suma asegurada">
+    <article class="opciones">
+    <button class="btn" onclick="micro100()">Micro 100kms</button>
+    <button class="btn" onclick="micro200()">Micro 200kms</button>
+    <button class="btn" onclick="mini100()">Minibus hasta 20 asientos 100kms</button>
+    <button class="btn" onclick="mini200()">Minibus hasta 20 asientos 200kms</button>
+    <button class="btn" onclick="mini100mas()">Minibus mas de 20 asientos 100kms</button>
+    <button class="btn" onclick="mini200mas()">Minibus mas de 20 asientos 200kms</button>
+    <button class="btn" onclick="miniTdp()">Minibus Todo el pais</button>
+    </article>
+    
+    <article class="coberturas">
+        <div><p id="textoRc"></p>
+        <p id="cobRc"></p></div>
+        <div><p id="textoB"></p>
+        <p id="cobB"></p></div>
+        <div><p id="textoB1"></p>
+        <p id="cobB1"></p></div>
+        <div><p id="textoC"></p>
+        <p id="cobC"></p></div>
+        <div><p id="textoC1"></p>
+        <p id="cobC1"></p></div>
+
+    </article>
+
+
+
+    <script src="scritpt.js" defer></script>
+
+
+</body>
+</html>
