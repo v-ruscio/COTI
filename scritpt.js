@@ -5,13 +5,13 @@ const tasaB =2.38
 const tasaB1 = 1.97
 const tasaC = 3.2
 const tasaC1 = 2.71
-const rc100 = 86554
-const rc200 = 92021
-const rc100h20 = 66744
-const rc200h20 = 69169
-const rc100m20 = 74191
-const rc200m20 = 78860
-const rcTdp = 133259
+const rc100 = 88804
+const rc200 = 94413
+const rc100h20 = 68480
+const rc200h20 = 70968
+const rc100m20 = 76120
+const rc200m20 = 80911
+const rcTdp = 136724
 
 //function guardarDato() {
 //    const datoIngresado = document.getElementById("miInput").value;
