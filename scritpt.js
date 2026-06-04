@@ -148,4 +148,49 @@ function miniTdp() {
 }
 
 
+let sumas = [
+    { anio: 'Año', suma: 'Suma asegurada'},
+    { anio: '2000', suma: '$10.000.000'},
+    { anio: '2001', suma: '$12.000.000'},
+    { anio: '2002', suma: '$13.000.000'},
+    { anio: '2003', suma: '$14.000.000'},
+    { anio: '2004', suma: '$15.000.000'},
+    { anio: '2005', suma: '$16.000.000'},
+    { anio: '2006', suma: '$18.000.000'},
+    { anio: '2007', suma: '$19.000.000'},
+    { anio: '2008', suma: '$20.000.000'},
+    { anio: '2009', suma: '$22.000.000'},
+    { anio: '2010', suma: '$24.000.000'},
+    { anio: '2011', suma: '$26.000.000'},
+    { anio: '2012', suma: '$28.000.000'},
+    { anio: '2013', suma: '$30.000.000'},
+
+];
+
+function mostrarSumas() {
+    
+    let anios=""
+//Recorremos el arreglo de objetos
+sumas.map(item=>{
+//Accedemos a su contenido
+  anios +=`<tr>
+  <td>${item.anio}</td>
+  <td>${item.suma}</td>
+  </tr>`
+})
+
+
+//Dibujamos la informacion
+document.getElementById("sa").innerHTML = anios;
+   
+
+        
+//        const anioProv = sumas[i].anio;       
+//        const saProv = sumas[i].suma;
+//    document.getElementById("year").textContent = anioProv;
+//    document.getElementById("sa").textContent = saProv;        
+    
+
+
+}
 

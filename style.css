@@ -40,6 +40,14 @@ div {
     
 }
 
+table, th, td {
+    border: 1px solid #222224;
+    border-collapse: collapse;
+    padding-left: 10rem;
+    padding-right: 10rem;
+    font-size: 2rem;
+}
+
 .suma {
     padding: 1rem;
     margin: 2rem;
@@ -58,6 +66,10 @@ div {
     margin: 1rem;
     border-radius: 1rem;
     box-shadow: 0 10px 30px rgba(36, 35, 35, 0.9);
+}
+ 
+.btn-especial{
+    background: #36369E;
 }
 
 .opciones {
