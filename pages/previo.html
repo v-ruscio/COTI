@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes anterior</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+    <nav class="header-nav">
+            <ul>
+                <li>
+                    <a href="../index.html">Inicio</a>
+                </li>
+                <li>
+                    <a href="./previo.html">Mes anterior</a>
+                </li>
+            </ul>
+
+        </nav>
+</header>
+<body>
+    <p class="titulo">COTIZADOR MICROS Y MINIBUSES</p>
+     <h1 class="texto-destacado">VALORES JUNIO 2026</h1>
+
+    <input type="text" class="suma" id="miInput" placeholder="Introduzca la suma asegurada">
+    <article class="opciones">
+    <button class="btn" onclick="micro100A()">Micro 100kms</button>
+    <button class="btn" onclick="micro200A()">Micro 200kms</button>
+    <button class="btn" onclick="mini100A()">Minibus hasta 20 asientos 100kms</button>
+    <button class="btn" onclick="mini200A()">Minibus hasta 20 asientos 200kms</button>
+    <button class="btn" onclick="mini100masA()">Minibus mas de 20 asientos 100kms</button>
+    <button class="btn" onclick="mini200masA()">Minibus mas de 20 asientos 200kms</button>
+    <button class="btn" onclick="miniTdpA()">Minibus Todo el pais</button>
+    <button class="btn btn-especial" onclick="mostrarSumas()">Ver S.A. micros</button>
+    
+    </article>
+    
+    <article class="coberturas">
+        <div><p id="textoRc"></p>
+        <p id="cobRc"></p></div>
+        <div><p id="textoB"></p>
+        <p id="cobB"></p></div>
+        <div><p id="textoB1"></p>
+        <p id="cobB1"></p></div>
+        <div><p id="textoC"></p>
+        <p id="cobC"></p></div>
+        <div><p id="textoC1"></p>
+        <p id="cobC1"></p></div>
+
+
+        <table>
+<thead>
+  <tr>
+   <th></th>
+   <th></th>
+  </tr>
+<thead>
+<tbody id="sa">
+
+</tbody>
+</table>
+
+    </article>
+
+
+
+    <script src="../scritpt.js" defer></script>
+
+
+</body>
+    
+</body>
+</html>
