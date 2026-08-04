@@ -3,23 +3,23 @@ const tasaB1 = 1.97;
 const tasaC = 3.2;
 const tasaC1 = 2.71;
 
-// RC mes en curso (Julio)
-const rc100 = 90669;
-const rc200 = 96396;
-const rc100h20 = 69918;
-const rc200h20 = 72458;
-const rc100m20 = 77718;
-const rc200m20 = 82610;
-const rcTdp = 139595;
+// RC mes en curso (Agosto)
+const rc100 = 92399;
+const rc200 = 98237;
+const rc100h20 = 71250;
+const rc200h20 = 73840;
+const rc100m20 = 79234;
+const rc200m20 = 84186;
+const rcTdp = 142264;
 
-// RC mes anterior (Junio)
-const rc100A = 88804;
-const rc200A = 94413;
-const rc100h20A = 68480;
-const rc200h20A = 70968;
-const rc100m20A = 76120;
-const rc200m20A = 80911;
-const rcTdpA = 136724;
+// RC mes anterior (Julio)
+const rc100A = 90669;
+const rc200A = 96396;
+const rc100h20A = 69918;
+const rc200h20A = 72458;
+const rc100m20A = 77718;
+const rc200m20A = 82610;
+const rcTdpA = 139595;
 
 //function guardarDato() {
 //    const datoIngresado = document.getElementById("miInput").value;
@@ -39,16 +39,24 @@ function micro100() {
   document.getElementById("cobRc").textContent = rc100;
   document.getElementById("textoB").textContent =
     "Cobertura B Micro 100kms $  ";
-  document.getElementById("cobB").textContent = datoIngresado * tasaB + rc100;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc100,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Micro 100kms $  ";
-  document.getElementById("cobB1").textContent = datoIngresado * tasaB1 + rc100;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc100,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Micro 100kms $  ";
-  document.getElementById("cobC").textContent = datoIngresado * tasaC + rc100;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc100,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Micro 100kms $  ";
-  document.getElementById("cobC1").textContent = datoIngresado * tasaC1 + rc100;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc100,
+  );
 }
 
 function micro200() {
@@ -59,16 +67,24 @@ function micro200() {
   document.getElementById("cobRc").textContent = rc200;
   document.getElementById("textoB").textContent =
     "Cobertura B Micro 200kms $  ";
-  document.getElementById("cobB").textContent = datoIngresado * tasaB + rc200;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc200,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Micro 200kms $  ";
-  document.getElementById("cobB1").textContent = datoIngresado * tasaB1 + rc200;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc200,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Micro 200kms $  ";
-  document.getElementById("cobC").textContent = datoIngresado * tasaC + rc200;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc200,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Micro 200kms $  ";
-  document.getElementById("cobC1").textContent = datoIngresado * tasaC1 + rc200;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc200,
+  );
 }
 
 function mini100() {
@@ -80,20 +96,24 @@ function mini100() {
   document.getElementById("cobRc").textContent = rc100h20;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus 100kms hasta 20 asientos $  ";
-  document.getElementById("cobB").textContent =
-    datoIngresado * tasaB + rc100h20;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc100h20,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus 100kms hasta 20 asientos $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc100h20;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc100h20,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus 100kms hasta 20 asientos $  ";
-  document.getElementById("cobC").textContent =
-    datoIngresado * tasaC + rc100h20;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc100h20,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus 100kms hasta 20 asientos $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc100h20;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc100h20,
+  );
 }
 
 function mini200() {
@@ -105,20 +125,24 @@ function mini200() {
   document.getElementById("cobRc").textContent = rc200h20;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus 200kms hasta 20 asientos $  ";
-  document.getElementById("cobB").textContent =
-    datoIngresado * tasaB + rc200h20;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc200h20,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus 200kms hasta 20 asientos $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc200h20;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc200h20,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus 200kms hasta 20 asientos $  ";
-  document.getElementById("cobC").textContent =
-    datoIngresado * tasaC + rc200h20;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc200h20,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus 200kms hasta 20 asientos $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc200h20;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc200h20,
+  );
 }
 
 function mini100mas() {
@@ -130,20 +154,24 @@ function mini100mas() {
   document.getElementById("cobRc").textContent = rc100m20;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus 100kms mas de 20 asientos $  ";
-  document.getElementById("cobB").textContent =
-    datoIngresado * tasaB + rc100m20;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc100m20,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus 100kms mas de 20 asientos $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc100m20;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc100m20,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus 100kms mas de 20 asientos $  ";
-  document.getElementById("cobC").textContent =
-    datoIngresado * tasaC + rc100m20;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc100m20,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus 100kms mas de 20 asientos $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc100m20;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc100m20,
+  );
 }
 
 function mini200mas() {
@@ -155,20 +183,24 @@ function mini200mas() {
   document.getElementById("cobRc").textContent = rc200m20;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus 200kms mas de 20 asientos $  ";
-  document.getElementById("cobB").textContent =
-    datoIngresado * tasaB + rc200m20;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc200m20,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus 200kms mas de 20 asientos $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc200m20;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc200m20,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus 200kms mas de 20 asientos $  ";
-  document.getElementById("cobC").textContent =
-    datoIngresado * tasaC + rc200m20;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc200m20,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus 200kms mas de 20 asientos $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc200m20;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc200m20,
+  );
 }
 
 function miniTdp() {
@@ -180,20 +212,28 @@ function miniTdp() {
   document.getElementById("cobRc").textContent = rcTdp;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus todo el pais $  ";
-  document.getElementById("cobB").textContent = datoIngresado * tasaB + rcTdp;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rcTdp,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus todo el pais $  ";
-  document.getElementById("cobB1").textContent = datoIngresado * tasaB1 + rcTdp;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rcTdp,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus todo el pais $  ";
-  document.getElementById("cobC").textContent = datoIngresado * tasaC + rcTdp;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rcTdp,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus todo el pais $  ";
-  document.getElementById("cobC1").textContent = datoIngresado * tasaC1 + rcTdp;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rcTdp,
+  );
 }
 
 //-----------------------------------------------------------------------------------------------
-// funciones mes antrior (junio)
+// funciones mes antrior (julio)
 
 function micro100A() {
   const datoIngresado = document.getElementById("miInput").value;
@@ -203,18 +243,24 @@ function micro100A() {
   document.getElementById("cobRc").textContent = rc100A;
   document.getElementById("textoB").textContent =
     "Cobertura B Micro 100kms $  ";
-  document.getElementById("cobB").textContent = datoIngresado * tasaB + rc100A;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc100A,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Micro 100kms $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc100A;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc100A,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Micro 100kms $  ";
-  document.getElementById("cobC").textContent = datoIngresado * tasaC + rc100A;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc100A,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Micro 100kms $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc100A;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc100A,
+  );
 }
 
 function micro200A() {
@@ -225,18 +271,24 @@ function micro200A() {
   document.getElementById("cobRc").textContent = rc200A;
   document.getElementById("textoB").textContent =
     "Cobertura B Micro 200kms $  ";
-  document.getElementById("cobB").textContent = datoIngresado * tasaB + rc200A;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc200A,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Micro 200kms $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc200A;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc200A,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Micro 200kms $  ";
-  document.getElementById("cobC").textContent = datoIngresado * tasaC + rc200A;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc200A,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Micro 200kms $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc200A;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc200A,
+  );
 }
 
 function mini100A() {
@@ -248,20 +300,24 @@ function mini100A() {
   document.getElementById("cobRc").textContent = rc100h20A;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus 100kms hasta 20 asientos $  ";
-  document.getElementById("cobB").textContent =
-    datoIngresado * tasaB + rc100h20A;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc100h20A,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus 100kms hasta 20 asientos $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc100h20A;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc100h20A,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus 100kms hasta 20 asientos $  ";
-  document.getElementById("cobC").textContent =
-    datoIngresado * tasaC + rc100h20A;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc100h20A,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus 100kms hasta 20 asientos $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc100h20A;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc100h20A,
+  );
 }
 
 function mini200A() {
@@ -273,20 +329,24 @@ function mini200A() {
   document.getElementById("cobRc").textContent = rc200h20A;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus 200kms hasta 20 asientos $  ";
-  document.getElementById("cobB").textContent =
-    datoIngresado * tasaB + rc200h20A;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc200h20A,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus 200kms hasta 20 asientos $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc200h20A;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc200h20A,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus 200kms hasta 20 asientos $  ";
-  document.getElementById("cobC").textContent =
-    datoIngresado * tasaC + rc200h20A;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc200h20A,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus 200kms hasta 20 asientos $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc200h20A;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc200h20A,
+  );
 }
 
 function mini100masA() {
@@ -298,20 +358,24 @@ function mini100masA() {
   document.getElementById("cobRc").textContent = rc100m20A;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus 100kms mas de 20 asientos $  ";
-  document.getElementById("cobB").textContent =
-    datoIngresado * tasaB + rc100m20A;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc100m20A,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus 100kms mas de 20 asientos $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc100m20A;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc100m20A,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus 100kms mas de 20 asientos $  ";
-  document.getElementById("cobC").textContent =
-    datoIngresado * tasaC + rc100m20A;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc100m20A,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus 100kms mas de 20 asientos $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc100m20A;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc100m20A,
+  );
 }
 
 function mini200masA() {
@@ -323,20 +387,24 @@ function mini200masA() {
   document.getElementById("cobRc").textContent = rc200m20A;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus 200kms mas de 20 asientos $  ";
-  document.getElementById("cobB").textContent =
-    datoIngresado * tasaB + rc200m20A;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rc200m20A,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus 200kms mas de 20 asientos $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rc200m20A;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rc200m20A,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus 200kms mas de 20 asientos $  ";
-  document.getElementById("cobC").textContent =
-    datoIngresado * tasaC + rc200m20A;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rc200m20A,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus 200kms mas de 20 asientos $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rc200m20A;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rc200m20A,
+  );
 }
 
 function miniTdpA() {
@@ -348,18 +416,24 @@ function miniTdpA() {
   document.getElementById("cobRc").textContent = rcTdpA;
   document.getElementById("textoB").textContent =
     "Cobertura B Minibus todo el pais $  ";
-  document.getElementById("cobB").textContent = datoIngresado * tasaB + rcTdpA;
+  document.getElementById("cobB").textContent = Math.round(
+    datoIngresado * tasaB + rcTdpA,
+  );
   document.getElementById("textoB1").textContent =
     "Cobertura B1 Minibus todo el pais $  ";
-  document.getElementById("cobB1").textContent =
-    datoIngresado * tasaB1 + rcTdpA;
+  document.getElementById("cobB1").textContent = Math.round(
+    datoIngresado * tasaB1 + rcTdpA,
+  );
   document.getElementById("textoC").textContent =
     "Cobertura C Minibus todo el pais $  ";
-  document.getElementById("cobC").textContent = datoIngresado * tasaC + rcTdpA;
+  document.getElementById("cobC").textContent = Math.round(
+    datoIngresado * tasaC + rcTdpA,
+  );
   document.getElementById("textoC1").textContent =
     "Cobertura C1 Minibus todo el pais $  ";
-  document.getElementById("cobC1").textContent =
-    datoIngresado * tasaC1 + rcTdpA;
+  document.getElementById("cobC1").textContent = Math.round(
+    datoIngresado * tasaC1 + rcTdpA,
+  );
 }
 
 let sumas = [
