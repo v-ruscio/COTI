@@ -4,22 +4,22 @@ const tasaC = 3.2;
 const tasaC1 = 2.71;
 
 // RC mes en curso (Noviembre)
-const rc100 = 97766;
-const rc200 = 103943;
-const rc100h20 = 75389;
-const rc200h20 = 78129;
-const rc100m20 = 83836;
-const rc200m20 = 89076;
-const rcTdp = 150527;
+const rc100 = 99962;
+const rc200 = 106282;
+const rc100h20 = 77084;
+const rc200h20 = 79887;
+const rc100m20 = 85721;
+const rc200m20 = 91077;
+const rcTdp = 153912;
 
 // RC mes anterior (Octubre)
-const rc100A = 95943;
-const rc200A = 102005;
-const rc100h20A = 73983;
-const rc200h20A = 76672;
-const rc100m20A = 82273;
-const rc200m20A = 87415;
-const rcTdpA = 147721;
+const rc100A = 97766;
+const rc200A = 103943;
+const rc100h20A = 75389;
+const rc200h20A = 78129;
+const rc100m20A = 83836;
+const rc200m20A = 89076;
+const rcTdpA = 150527;
 
 //function guardarDato() {
 //    const datoIngresado = document.getElementById("miInput").value;
